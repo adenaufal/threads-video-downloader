@@ -1,0 +1,73 @@
+{
+  "extName": { "message": "Threads Video Downloader" },
+  "extDescription": {
+    "message": "Download videos from Threads posts. Hover over a video and click Download."
+  },
+
+  "btnDownload": { "message": "Download" },
+  "btnDownloadLabel": { "message": "Download this video" },
+  "btnStarted": { "message": "Started" },
+  "toastStarted": {
+    "message": "Download started. Look in the Threads folder of your downloads."
+  },
+  "toastStartedMany": {
+    "message": "$COUNT$ downloads started. Look in the Threads folder of your downloads.",
+    "placeholders": { "count": { "content": "$1", "example": "2" } }
+  },
+  "toastFailed": {
+    "message": "Download failed: $ERROR$",
+    "placeholders": { "error": { "content": "$1", "example": "Network error" } }
+  },
+  "errorNoVideo": {
+    "message": "Cannot find the video file. Play the video for a moment, then try again."
+  },
+  "errorReload": {
+    "message": "The extension was updated. Reload this page, then try again."
+  },
+  "errorBlockedUrl": { "message": "This video address is not on the Threads video servers." },
+
+  "popupLoading": { "message": "Looking for videos…" },
+  "popupCount": {
+    "message": "Videos on this page: $COUNT$",
+    "placeholders": { "count": { "content": "$1", "example": "4" } }
+  },
+  "popupDownload": { "message": "Download" },
+  "popupDownloadAria": {
+    "message": "Download video from $NAME$",
+    "placeholders": { "name": { "content": "$1", "example": "@zuck" } }
+  },
+  "popupDownloadAll": {
+    "message": "Download all ($COUNT$)",
+    "placeholders": { "count": { "content": "$1", "example": "4" } }
+  },
+  "popupAllStarted": {
+    "message": "Downloads started: $COUNT$",
+    "placeholders": { "count": { "content": "$1", "example": "4" } }
+  },
+  "popupStarted": { "message": "Started" },
+  "popupFailed": { "message": "Failed" },
+  "popupSlide": {
+    "message": "Slide $INDEX$ of $TOTAL$",
+    "placeholders": {
+      "index": { "content": "$1", "example": "2" },
+      "total": { "content": "$2", "example": "5" }
+    }
+  },
+  "popupUnknownUser": { "message": "Threads video" },
+  "popupNotThreadsTitle": { "message": "This is not a Threads page" },
+  "popupNotThreads": {
+    "message": "Open a post, a profile, or the feed on threads.com. Then open this panel again."
+  },
+  "popupOpenThreads": { "message": "Open Threads" },
+  "popupReloadTitle": { "message": "Reload needed" },
+  "popupNeedsReload": {
+    "message": "This tab opened before the extension was installed or updated. Reload the tab to find its videos."
+  },
+  "popupReload": { "message": "Reload tab" },
+  "popupEmpty": { "message": "No videos found yet" },
+  "popupEmptyHint": { "message": "Scroll to load more posts, then check again." },
+  "popupCheckAgain": { "message": "Check again" },
+  "popupHint": {
+    "message": "Tip: on Threads, hover over a video to show the Download button."
+  }
+}

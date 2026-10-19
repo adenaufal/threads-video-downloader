@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Threads Video Downloader</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <img class="logo" src="../icons/icon-32.png" alt="" width="20" height="20" />
+      <div class="titles">
+        <h1 data-i18n="extName">Threads Video Downloader</h1>
+        <p id="summary" class="summary" hidden></p>
+      </div>
+    </header>
+
+    <main id="view" class="view" aria-live="polite" aria-busy="true"></main>
+
+    <footer id="footer" class="footer" hidden>
+      <button id="download-all" class="button primary" type="button"></button>
+    </footer>
+
+    <template id="row-template">
+      <li class="row">
+        <div class="thumb">
+          <img alt="" loading="lazy" referrerpolicy="no-referrer" />
+          <svg class="placeholder" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7.5v9l7.5-4.5z" /></svg>
+        </div>
+        <div class="meta">
+          <p class="user"></p>
+          <p class="caption"></p>
+          <p class="details"></p>
+        </div>
+        <button class="button secondary row-download" type="button">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" /></svg>
+          <span class="label"></span>
+        </button>
+      </li>
+    </template>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,73 @@
+{
+  "extName": { "message": "Threads Video Downloader" },
+  "extDescription": {
+    "message": "Unduh video dari postingan Threads. Arahkan kursor ke video, lalu klik Unduh."
+  },
+
+  "btnDownload": { "message": "Unduh" },
+  "btnDownloadLabel": { "message": "Unduh video ini" },
+  "btnStarted": { "message": "Dimulai" },
+  "toastStarted": {
+    "message": "Unduhan dimulai. Cek folder Threads di lokasi unduhan."
+  },
+  "toastStartedMany": {
+    "message": "$COUNT$ unduhan dimulai. Cek folder Threads di lokasi unduhan.",
+    "placeholders": { "count": { "content": "$1", "example": "2" } }
+  },
+  "toastFailed": {
+    "message": "Unduhan gagal: $ERROR$",
+    "placeholders": { "error": { "content": "$1", "example": "Network error" } }
+  },
+  "errorNoVideo": {
+    "message": "File video tidak ditemukan. Putar videonya sebentar, lalu coba lagi."
+  },
+  "errorReload": {
+    "message": "Ekstensi baru saja diperbarui. Muat ulang halaman ini, lalu coba lagi."
+  },
+  "errorBlockedUrl": { "message": "Alamat video ini bukan dari server video Threads." },
+
+  "popupLoading": { "message": "Mencari video…" },
+  "popupCount": {
+    "message": "Video di halaman ini: $COUNT$",
+    "placeholders": { "count": { "content": "$1", "example": "4" } }
+  },
+  "popupDownload": { "message": "Unduh" },
+  "popupDownloadAria": {
+    "message": "Unduh video dari $NAME$",
+    "placeholders": { "name": { "content": "$1", "example": "@zuck" } }
+  },
+  "popupDownloadAll": {
+    "message": "Unduh semua ($COUNT$)",
+    "placeholders": { "count": { "content": "$1", "example": "4" } }
+  },
+  "popupAllStarted": {
+    "message": "Unduhan dimulai: $COUNT$",
+    "placeholders": { "count": { "content": "$1", "example": "4" } }
+  },
+  "popupStarted": { "message": "Dimulai" },
+  "popupFailed": { "message": "Gagal" },
+  "popupSlide": {
+    "message": "Slide $INDEX$ dari $TOTAL$",
+    "placeholders": {
+      "index": { "content": "$1", "example": "2" },
+      "total": { "content": "$2", "example": "5" }
+    }
+  },
+  "popupUnknownUser": { "message": "Video Threads" },
+  "popupNotThreadsTitle": { "message": "Ini bukan halaman Threads" },
+  "popupNotThreads": {
+    "message": "Buka postingan, profil, atau beranda di threads.com. Lalu buka panel ini lagi."
+  },
+  "popupOpenThreads": { "message": "Buka Threads" },
+  "popupReloadTitle": { "message": "Perlu dimuat ulang" },
+  "popupNeedsReload": {
+    "message": "Tab ini dibuka sebelum ekstensi dipasang atau diperbarui. Muat ulang tab untuk mencari videonya."
+  },
+  "popupReload": { "message": "Muat ulang tab" },
+  "popupEmpty": { "message": "Belum ada video" },
+  "popupEmptyHint": { "message": "Gulir untuk memuat postingan lain, lalu cek lagi." },
+  "popupCheckAgain": { "message": "Cek lagi" },
+  "popupHint": {
+    "message": "Tips: di Threads, arahkan kursor ke video untuk menampilkan tombol Unduh."
+  }
+}
