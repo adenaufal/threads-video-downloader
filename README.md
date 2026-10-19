@@ -16,8 +16,8 @@ Ekstensi Chrome untuk mengunduh video dari Threads (threads.com dan threads.net)
 ## Cara memasang
 
 1. Unduh kode ini dengan salah satu cara berikut:
-   - Klik **Code → Download ZIP** di halaman GitHub ini, lalu ekstrak file ZIP-nya.
-   - Jalankan `git clone https://github.com/adenaufal/threads-video-downloader.git`.
+   - Di halaman GitLab ini, klik **Code** di atas daftar file, lalu pilih **zip** di bagian **Source code**. Ekstrak file ZIP-nya.
+   - Jalankan `git clone https://gitlab.com/adenaufal/threads-video-downloader.git`.
 2. Buka `chrome://extensions` di Chrome.
 3. Aktifkan **Developer mode** (pojok kanan atas).
 4. Klik **Load unpacked**.
