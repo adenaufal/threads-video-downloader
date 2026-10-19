@@ -78,10 +78,52 @@ threads-video-downloader/
 ├── manifest.json          Konfigurasi ekstensi (Manifest V3)
 ├── _locales/              Teks antarmuka (en, id)
 ├── icons/                 Ikon ekstensi
-└── src/
-    ├── background.js      Service worker: memulai unduhan, membuat nama file
-    ├── media.js           Membaca data video dari JSON Threads
-    ├── page-hook.js       Menyalin respons GraphQL yang berisi video (dunia halaman)
-    ├── content.js         Tombol Unduh, notifikasi, dan daftar video untuk popup
-    ├── popup.html/.css/.js  Popup di toolbar
+├── src/
+│   ├── background.js      Service worker: memulai unduhan, membuat nama file
+│   ├── media.js           Membaca data video dari JSON Threads
+│   ├── page-hook.js       Menyalin respons GraphQL yang berisi video (dunia halaman)
+│   ├── content.js         Tombol Unduh, notifikasi, dan daftar video untuk popup
+│   └── popup.html/.css/.js  Popup di toolbar
+├── test/                  Skrip uji (lihat bagian Pengujian)
+└── LICENSE                Lisensi MIT
 ```
+
+## Pengujian
+
+Skrip uji ada di folder `test/` dan butuh Node.js 20 atau lebih baru. Ekstensi sendiri tidak butuh langkah ini.
+
+```sh
+cd test
+npm install
+npx playwright install chromium
+```
+
+Perintah terakhir mengunduh Chromium untuk uji di browser. Uji unit tidak memerlukannya.
+
+| Perintah | Isi |
+| --- | --- |
+| `npm test` | Uji unit untuk `src/media.js` dengan data Threads buatan. Tanpa browser dan tanpa internet. |
+| `npm run e2e` | Uji end-to-end di Chromium: dua postingan publik Threads (unduhan sungguhan), popup, dan satu halaman tiruan. Butuh internet. |
+| `npm run visual` | Tangkapan layar tombol Unduh dan popup dalam bahasa Indonesia, mode terang dan gelap. Butuh internet. |
+| `npm run download-race` | Mencoba memicu masalah Chromium yang menjadi alasan antrean unduhan di `src/background.js`. Masalah itu tidak muncul di setiap percobaan. Butuh internet. |
+
+Bagian dalam `< >` adalah placeholder. Ganti dengan path di komputermu, atau hilangkan untuk memakai default:
+
+```sh
+node unit.mjs [<folder-ekstensi>] [<halaman-threads.html>]
+node e2e.mjs [<folder-ekstensi>] [<folder-output>]
+node visual.mjs [<folder-ekstensi>] [<folder-output>]
+node download-race.mjs [<folder-ekstensi>] [<folder-output>]
+```
+
+- `<folder-ekstensi>`: folder yang berisi `manifest.json`. Default: folder di atas `test/`.
+- `<halaman-threads.html>`: opsional. Halaman Threads yang kamu simpan sendiri. Uji unit lalu juga memeriksa semua video di halaman itu.
+- `<folder-output>`: tempat tangkapan layar dan file unduhan. Default: `test/output/<nama-uji>/`. Setiap kali uji jalan, skrip membuat subfolder baru dengan waktu mulai sebagai nama. Skrip tidak menghapus isi folder output.
+
+Uji end-to-end dan uji visual memakai postingan publik yang tercatat di `test/common.mjs`. Kalau postingan itu dihapus, ganti dengan postingan lain yang jenis medianya sama.
+
+Variabel lingkungan `ONLY` memilih bagian uji end-to-end: A video tunggal, B carousel, C popup, D halaman tiruan. Contoh: `ONLY=AB npm run e2e` (PowerShell: `$env:ONLY='AB'; npm run e2e`).
+
+## Lisensi
+
+[MIT](LICENSE)
